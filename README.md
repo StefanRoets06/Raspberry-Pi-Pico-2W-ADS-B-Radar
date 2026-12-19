@@ -2,6 +2,8 @@
 
 A live aircraft radar for the **Raspberry Pi Pico 2 W** and the [Waveshare Pico-LCD-1.14](https://www.waveshare.com/wiki/Pico-LCD-1.14) (240×135 LCD with buttons). Written in MicroPython. It pulls ADS-B data over WiFi from free, key-less APIs and shows nearby planes on a radar, a list and a detail screen.
 
+![Pico ADS-B Radar](pictures/image2.jpeg)
+
 ## Features
 
 - Radar, list and detail views, with a database info panel on the radar
